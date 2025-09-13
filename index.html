@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta insana</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+   <audio id="musica" autoplay loop>
+  <source src="Counting Crows - Accidentally In Love Official Music Video.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio.
+</audio>
+
+<script>
+  const musica = document.getElementById("musica");
+  musica.volume = 1.0; // volumen normal
+  // En algunos navegadores es necesario forzar play después de cargar
+  window.addEventListener("click", () => {
+    musica.play().catch(() => {});
+  }, { once: true });
+</script>
+
+
+  <!-- Fondo con corazones animados -->
+  <div class="corazones" id="corazones"></div>
+
+  <!-- Contenedor para carta + imagen -->
+  <div class="contenido">
+    <div class="carta">
+      <h1>Para la keren❤️</h1>
+      <p>
+        Desde el primer momento que te vi supe que eras gei.<br>
+        Tu sonrisa, tu voz, tu forma de ser, cada una de esas cosas me dieron señales que eras gei.<br><br>
+        Aveces me pregunto como alguien tan linda puede ser tan autista, hoy haciendo el parcial te mirabas bonita y al mismo tiempo tonta xddd.<br><br>
+        Soy demasiado increible para la programacion.<br><br>
+        Pero apesar de que seas gei reirme con vos es una de las cosas que mas disfruto de la universidad 0ta.
+
+      </p>
+    </div>
+
+    <div class="arbol">
+      <img src="img/imgg.jpg" alt="Árbol de corazones">
+    </div>
+  </div>
+
+  <div class="contador">
+    <p>Dias que llevas siendo linda: <span id="dias">0</span> días</p>
+    <p>Dias que faltan para que dejes de ser linda: <span id="aniversario">--</span></p>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
